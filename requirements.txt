@@ -1,0 +1,7 @@
+transformers>=4.35.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+torch>=2.0.0
+flask>=2.0.0
+flask-cors>=3.0.0
+python-dotenv>=1.0.0
